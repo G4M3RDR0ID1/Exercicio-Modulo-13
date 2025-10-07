@@ -1,0 +1,14 @@
+@use 'variaveis' as *;
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin card-estilo {
+  background: $cor-clara;
+  padding: $espacamento;
+  border-radius: 8px;
+  text-align: center;
+}
